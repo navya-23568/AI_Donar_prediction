@@ -1,5 +1,5 @@
 import pandas as pd
-
+import joblib
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
@@ -8,6 +8,7 @@ from sklearn.metrics import accuracy_score, classification_report, confusion_mat
 
 # Load dataset
 df = pd.read_csv("data/blood_transfusion.csv")
+
 
 # Features
 X = df[
@@ -19,11 +20,12 @@ X = df[
     ]
 ]
 
+
 # Target
 y = df["whether he/she donated blood in March 2007"]
 
 
-# Split data into training and testing sets
+# Split data
 X_train, X_test, y_train, y_test = train_test_split(
     X,
     y,
@@ -33,16 +35,21 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 
 
-# Scale the features
+# Scale features
 scaler = StandardScaler()
 
 X_train_scaled = scaler.fit_transform(X_train)
 X_test_scaled = scaler.transform(X_test)
 
 
-# Create and train model
-model = LogisticRegression(random_state=42)
+# Balanced Logistic Regression
+model = LogisticRegression(
+    random_state=42,
+    class_weight="balanced"
+)
 
+
+# Train model
 model.fit(X_train_scaled, y_train)
 
 
@@ -53,7 +60,7 @@ y_pred = model.predict(X_test_scaled)
 # Evaluate model
 accuracy = accuracy_score(y_test, y_pred)
 
-print("===== MODEL RESULTS =====")
+print("===== FINAL MODEL RESULTS =====")
 print("Accuracy:", accuracy)
 
 print("\n===== CLASSIFICATION REPORT =====")
@@ -61,3 +68,7 @@ print(classification_report(y_test, y_pred))
 
 print("\n===== CONFUSION MATRIX =====")
 print(confusion_matrix(y_test, y_pred))
+joblib.dump(model,"model.pkl")
+joblib.dump(scaler,"scaler.pkl")
+
+print("\nModel and scaler saved successfully.")
