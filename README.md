@@ -1,34 +1,60 @@
-# AI Blood Donor Prediction
+# Hi, I'm Navya 👋
 
-## Project Overview
+### B.Tech Student | Python & Data Analytics | Machine Learning
 
-This project uses Machine Learning to predict whether a blood donor is likely to donate blood.
+I am a B.Tech student interested in **Data Analytics, Python, Machine Learning, and practical problem-solving**.
 
-## Machine Learning Model
+I enjoy working with data, building analytical projects, creating visualizations, and turning raw information into meaningful insights.
 
-Balanced Logistic Regression is used as the final model.
+## 🛠️ Skills
 
-## Model Performance
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- SQL
+- Git & GitHub
+- Data Visualization
 
-Accuracy: 72%
+## 🚀 Projects
 
-Donor Recall: 83%
+### 🩸 AI Blood Donor Prediction
 
-Donor F1-score: 59%
+Machine Learning project that predicts whether a blood donor is likely to donate blood.
 
-## Technologies Used
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Joblib
 
-Python
-Pandas
-Scikit-learn
-NumPy
-Joblib
-Git and GitHub
+**Model:** Balanced Logistic Regression
 
-## How to Run
+**Performance:**
+- Accuracy: 72%
+- Donor Recall: 83%
+- Donor F1-score: 59%
 
-python src/check_data.py
+🔗 [View Project](https://github.com/navya-23568/AI_Donar_prediction)
 
-python src/train_model.py
+### 🎓 Student Placement Analytics
 
-python src/predict.py
+Data analytics project analyzing factors that influence student placement outcomes.
+
+**Technologies:** Python, Pandas, Matplotlib, Seaborn
+
+**Analysis includes:**
+- CGPA vs Placement
+- Technical Skills vs Placement
+- Soft Skills vs Placement
+- Internship vs Placement
+- Certifications vs Placement
+
+🔗 [View Project](https://github.com/navya-23568/student-placement-analytics)
+
+## 🌐 Portfolio
+
+🔗 [Visit My Portfolio](https://navya-23568.github.io/portfolio/)
+
+## 📫 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/navya-sanaboina/)
+- 💻 [GitHub](https://github.com/navya-23568)
